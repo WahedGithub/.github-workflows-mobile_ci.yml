@@ -17,12 +17,12 @@ jobs:
     - name: Set up Python
       uses: actions/setup-python@v4
       with:
-        python-version: '3.15'
+        python-version: '3.12'
 
     - name: Install Node.js (for Appium)
       uses: actions/setup-node@v4
       with:
-        node-version: '24'
+        node-version: '20'
 
     - name: Install Appium & Android Driver
       run: |
@@ -40,7 +40,7 @@ jobs:
     - name: Start Appium Server (Background)
       run: |
         appium &
-        sleep 6
+        sleep 15
 
     - name: Restart ADB Server
       run: |
