@@ -67,5 +67,5 @@ jobs:
     - name: Send Slack Notification
       uses: slackapi/slack-github-action@v1.26.0
       with:
-        SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK-URL }}
+        webhook_url: ${{ secrets.SLACK_WEBHOOK-URL }}
       if: always()
