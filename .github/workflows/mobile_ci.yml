@@ -34,18 +34,8 @@ jobs:
         python -m pip install --upgrade pip
         pip install Appium-Python-Client pytest pytest-html pytest-rerunfailures
 
-    - name: Run Android Emulator
-      uses: reactivecircus/android-emulator-runner@v2
-      with:
-        api-level: 30
-        target: google_apis
-        arch: x86_64
-        force-avd-creation: true
-        emulator-boot-timeout: 900
-        script: echo "Emulator started"
-
-    - name: Debug Emulator Logs
-      run: adb logcat -d > emulator_logs.txt
+    - name: Verify Physical Device Connection
+      run: adb devices
 
     - name: Start Appium Server (Background)
       run: |
@@ -53,7 +43,7 @@ jobs:
         sleep 5
 
     - name: Restart ADB Server
-      run : |
+      run: |
         adb kill-server
         adb start-server
 
@@ -67,7 +57,7 @@ jobs:
       with:
         name: html-test-report
         path: reports/report.html
-        
+
     - name: Send Slack Notification
       uses: slackapi/slack-github-action@v1.26.0
       with:
