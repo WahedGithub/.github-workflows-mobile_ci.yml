@@ -53,8 +53,8 @@ jobs:
 
     - name: Start Appium Server (Background)
       run: |
-        appium &
-        sleep 10
+        appium
+        sleep 12
 
     - name: Restart ADB Server
       run: |

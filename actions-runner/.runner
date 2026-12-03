@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 21,
+  "agentName": "Wahed-Automation",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus25.actions.githubusercontent.com/sUgC4LtaDQXf9EUHoZak8jI5wthyT7nakz99cYwNkWYL3F5o06/",
+  "gitHubUrl": "https://github.com/WahedGithub/.github-workflows-mobile_ci.yml",
+  "workFolder": "Mobile_Automation",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}

@@ -1,0 +1,12 @@
+﻿{
+  "repositoryName": "WahedGithub/.github-workflows-mobile_ci.yml",
+  "pipelineDirectory": ".github-workflows-mobile_ci.yml",
+  "workspaceDirectory": ".github-workflows-mobile_ci.yml\\.github-workflows-mobile_ci.yml",
+  "repositories": {
+    "WahedGithub/.github-workflows-mobile_ci.yml": {
+      "repositoryPath": ".github-workflows-mobile_ci.yml\\.github-workflows-mobile_ci.yml",
+      "lastRunOn": "12/02/2026 23:26:11 -05:00"
+    }
+  },
+  "lastRunOn": "12/02/2026 23:39:44 -05:00"
+}
