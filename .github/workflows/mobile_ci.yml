@@ -26,8 +26,7 @@ jobs:
 
     - name: Install Appium & Android Driver
       run: |
-        npm install -g appium@4.0.0-beta.6
-        appium driver install uiautomator2@9.0.2
+        npm install -g appium@4.0.0-beta.6;appium driver install uiautomator2@9.0.2
 
     - name: Install Dependencies
       run: |
