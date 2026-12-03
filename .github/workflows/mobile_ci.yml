@@ -34,6 +34,11 @@ jobs:
         python -m pip install --upgrade pip
         pip install Appium-Python-Client pytest pytest-html pytest-rerunfailures
 
+    - name: Restart ADB Server
+      run: |
+            adb kill-server
+            adb start-server
+
     - name: Verify Physical Device Connection
       run: |
         adb kill-server
@@ -45,6 +50,7 @@ jobs:
         adb kill-server
         adb start-server
         adb devices
+    
 
     - name: Start Appium Server (Background)
       run: |
