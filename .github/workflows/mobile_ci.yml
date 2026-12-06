@@ -72,8 +72,14 @@ jobs:
         name: html-test-report
         path: reports/report.html
 
+    
     - name: Send Slack Notification
-      uses: slackapi/slack-github-action@v1.26.0
-      with:
-        webhook_url: ${{ secrets.SLACK_WEBHOOK-URL }}
       if: always()
+      uses: slackapi/slack-github-action@v1.26.0
+      env:
+        SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      with:
+        payload: |
+          {
+            "text": "Mobile Automation workflow completed with status: ${{ job.status }}"
+          }
