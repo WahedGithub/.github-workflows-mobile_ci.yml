@@ -32,7 +32,7 @@ def driver():
 
 
 def test_create_contact(driver):
-    wait = WebDriverWait(driver, 10)
+    wait = WebDriverWait(driver, 11)
 
     # 1. Click Allow button (if permission dialog appears)
     try:

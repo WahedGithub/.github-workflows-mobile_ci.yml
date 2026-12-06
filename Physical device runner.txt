@@ -1,1 +1,3 @@
 Runner name: Wahed-Automation
+
+Enter name of work folder: [press Enter for _work] Mobile_Automation
